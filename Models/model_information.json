@@ -1,0 +1,23 @@
+{
+    "model_name": "Tuned Random Forest",
+    "r2_score": 0.9401950346935355,
+    "mae": 3229110.9585415795,
+    "rmse": 7121199.845751225,
+    "features": [
+        "BHK",
+        "Area_sqft",
+        "Bathroom",
+        "Balcony",
+        "location",
+        "Status",
+        "Floor",
+        "Transaction",
+        "Furnishing",
+        "facing",
+        "overlooking",
+        "Ownership",
+        "Car Parking"
+    ],
+    "target": "Price_Rupees",
+    "currency": "INR"
+}
